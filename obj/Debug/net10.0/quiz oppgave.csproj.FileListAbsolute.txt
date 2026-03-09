@@ -12,3 +12,4 @@ C:\Users\47405\OneDrive\Desktop\quiz oppgave\obj\Debug\net10.0\refint\quiz oppga
 C:\Users\47405\OneDrive\Desktop\quiz oppgave\obj\Debug\net10.0\quiz oppgave.pdb
 C:\Users\47405\OneDrive\Desktop\quiz oppgave\obj\Debug\net10.0\quiz oppgave.genruntimeconfig.cache
 C:\Users\47405\OneDrive\Desktop\quiz oppgave\obj\Debug\net10.0\ref\quiz oppgave.dll
+C:\Users\47405\OneDrive\Desktop\quiz oppgave\obj\Debug\net10.0\quiz oppgave.sourcelink.json

@@ -13,7 +13,7 @@ using System.Reflection;
 [assembly: System.Reflection.AssemblyCompanyAttribute("quiz oppgave")]
 [assembly: System.Reflection.AssemblyConfigurationAttribute("Debug")]
 [assembly: System.Reflection.AssemblyFileVersionAttribute("1.0.0.0")]
-[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0")]
+[assembly: System.Reflection.AssemblyInformationalVersionAttribute("1.0.0+ac0ddaf4c7931dd5575c5bc1e035b6475a5f606a")]
 [assembly: System.Reflection.AssemblyProductAttribute("quiz oppgave")]
 [assembly: System.Reflection.AssemblyTitleAttribute("quiz oppgave")]
 [assembly: System.Reflection.AssemblyVersionAttribute("1.0.0.0")]

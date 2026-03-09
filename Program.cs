@@ -11,7 +11,7 @@ Console.WriteLine("b) Bangkok");
 Console.WriteLine("c) Warsaw");
 Console.WriteLine("d) Rome");
 
-string answer = Console.ReadLine();
+ string answer = Console.ReadLine();
 
 if (answer == "c")
 {
@@ -44,6 +44,30 @@ if (answer == "a")
     score = score + 1;
 }
 
+
+Console.WriteLine("Question 4: What is the color of the sea?");
+Console.WriteLine("a) Green");
+Console.WriteLine("b) Blue");
+Console.WriteLine("c) Red");
+Console.WriteLine("d) Black and Yellow");
+
+answer = Console.ReadLine();
+
+if (answer == "b")
+{
+    score = score + 1;
+}
+
+Console.WriteLine("Question 5: How many colors are in a rainbow?");
+Console.WriteLine("a) 5");
+Console.WriteLine("b) 6");
+Console.WriteLine("c) 7");
+Console.WriteLine("d) 8");
+
+answer = Console.ReadLine();
+
+if (answer == "c")
+{
+    score = score +1;
+}
 Console.WriteLine("Your score is: " + score);
-
-
